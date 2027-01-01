@@ -296,7 +296,7 @@ To use your own recordings, put `.wav` files in a folder with a `manifest.json` 
 
 ## License
 
-[MIT](LICENSE) © 2026 Strixeon. The Inter, Manrope, Geist and Geist Mono typefaces are included under the [SIL Open Font License](public/font-licenses.txt).
+[MIT](LICENSE) © 2027 Strixeon. The Inter, Manrope, Geist and Geist Mono typefaces are included under the [SIL Open Font License](public/font-licenses.txt).
 
 Kinetix was started on January 1, 2027.
 
