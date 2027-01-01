@@ -33,7 +33,7 @@ export const config = {
   pricesUrl: "https://catalog.shopify.com/api/ucp/mcp",
   // Shopify only answers apps that link to a public profile: ucp-agent.json in this
   // repository, at a fixed commit.
-  profileUrl: "https://cdn.jsdelivr.net/gh/strixeon/kinetix@83a7016f651ed327d219c0a617bc0a6f6e01dd71/ucp-agent.json",
+  profileUrl: "https://cdn.jsdelivr.net/gh/strixeon/kinetix@64880a11227c40d0c8d079b6a23f921cf7e098c6/ucp-agent.json",
   wikiUrl: "https://en.wikipedia.org/w/api.php",
   lookupTimeoutMs: 20_000,
   // Buttons that put a card into a Mac app.
