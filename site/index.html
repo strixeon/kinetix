@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kinetix: say it, it’s sorted</title>
+  <meta name="description" content="Kinetix turns what you say into tasks, deadlines and messages, and hears which words you stress. It runs on your own computer.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Kinetix: say it, it’s sorted">
+  <meta property="og:description" content="Voice to action, entirely on your own computer. It even hears which words you stress.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://strixeon-kinetix.pages.dev/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top"><img src="icon.svg" alt="" width="24" height="24">Kinetix</a>
+    <a class="button primary" href="#start">Get Kinetix</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <p class="label">Voice to action // On your own computer</p>
+        <h1 id="voice" aria-label="Say everything on your mind."><span>Say </span><span>everything</span><br><span>on your mind.</span></h1>
+        <p class="lede body">Kinetix turns what you say into tasks, deadlines and messages. It runs on your own computer, even with the Wi-Fi off.</p>
+        <a class="button glass" href="#demo">Watch the demo</a>
+      </div>
+      <a class="talk" href="#start">
+        <svg viewBox="-150 -150 300 300" aria-hidden="true"><circle class="dial" r="134" pathLength="720"/><circle class="face" r="108"/></svg>
+        <span>Get Kinetix</span>
+      </a>
+    </section>
+
+    <section class="film" id="demo">
+      <div class="column">
+        <video controls muted playsinline preload="none" width="1920" height="1080" poster="demo.jpg" aria-label="Kinetix demo, one minute, with captions on screen and no sound">
+          <source src="demo.mp4" type="video/mp4">
+          <a href="demo.mp4">Watch the demo video</a>
+        </video>
+        <p class="small">The real app on a MacBook Air, in one take at real speed. A computer voice does the talking. The video is silent, with captions.</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="column">
+        <p class="label">What it does</p>
+        <h2 class="title">Talk once. <span>It’s sorted.</span></h2>
+
+        <article class="panel"><div class="face-stress">
+          <div class="copy">
+            <p class="tag"><b>01</b>Stress</p>
+            <h3 class="heading">It hears how you say it.</h3>
+            <p class="body">Tap Marco or Berlin to stress it. The words stay the same. The result doesn’t.</p>
+          </div>
+          <div class="demo">
+            <p class="said" id="said"></p>
+            <div class="tasks" aria-live="polite">
+              <div class="task" data-word="Marco"><p>Send Marco the pitch deck</p><small>You stressed “Marco”</small><em>High</em></div>
+              <div class="task" data-word="Berlin"><p>Book the flight to Berlin</p><small>You stressed “Berlin”</small><em>High</em></div>
+            </div>
+            <p class="small">Both results were recorded in the app with a computer voice.</p>
+          </div>
+        </div></article>
+
+        <article class="panel"><div class="face-rewind">
+          <div class="copy">
+            <p class="tag"><b>02</b>Rewind</p>
+            <h3 class="heading">I never pressed record.</h3>
+            <p class="body">Turn on Rewind and just talk. Tap “Catch that”, and the last 30 seconds become cards. Until you tap, the sound stays in the browser tab, and anything older is overwritten.</p>
+          </div>
+          <div class="demo">
+            <div class="loop" id="loop" aria-hidden="true"></div>
+            <p class="scale small"><span>30 seconds ago</span><span>Now</span></p>
+            <p class="quote">“…I need to call the hotel before noon, and text Anna that the pitch went well.”</p>
+            <div class="tasks">
+              <div class="task"><small>Task</small><p>Call the hotel</p></div>
+              <div class="task"><small>Message to Anna</small><p>The pitch went well.</p></div>
+            </div>
+          </div>
+        </div></article>
+
+        <article class="panel"><div class="face-lookup">
+          <div class="copy">
+            <p class="tag"><b>03</b>Look up</p>
+            <h3 class="heading">It never makes up a price.</h3>
+            <p class="body">Ask for flights, hotels, weather or a product. Gemma works out what to search for, and the results come straight from live sources.</p>
+          </div>
+          <div class="demo white">
+            <h4 class="heading">Lyon to Düsseldorf</h4>
+            <ul class="flights">
+            <li><b>$144</b><p>8:35 PM to 10:00 PM<small>Fastest, direct, Eurowings</small></p></li>
+            <li><b>$120</b><p>2:10 PM to 5:55 PM<small>Cheapest, 1 stop (AMS), KLM</small></p></li>
+            <li><b>$120</b><p>6:15 PM to 10:10 PM<small>1 stop (AMS), KLM</small></p></li>
+            <li><b>$166</b><p>7:15 PM to 8:40 PM<small>Direct, Eurowings</small></p></li>
+            </ul>
+            <p class="small">Four of the five flights Kinetix found on Kiwi.com on December 30, 2026.</p>
+          </div>
+        </div></article>
+      </div>
+    </section>
+
+    <div class="tapes" aria-hidden="true">
+      <p class="tape mono"><span>Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> </span><span>Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> </span></p>
+      <p class="tape"><span>Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> </span><span>Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> Runs on your Mac <i>//</i> Open source <i>//</i> No account <i>//</i> Built in Miami <i>//</i> </span></p>
+    </div>
+
+    <section class="private">
+      <div class="column">
+        <h2 class="title">Your voice stays home. <span>In plain numbers.</span></h2>
+        <div class="cards">
+          <div class="card"><p class="small">No account</p><p><b>0</b>accounts to make</p></div>
+          <div class="card"><p class="small">On your computer</p><p><b>0</b>recordings saved or uploaded</p></div>
+          <div class="card"><p class="small">Speed</p><p><b>3</b>seconds to the first card, roughly</p></div>
+        </div>
+        <p class="small">Only a search you ask for goes online. Timed on a MacBook Air (M5, 16 GB) with the model loaded.</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="column split">
+        <h2 class="title">Gemma sorts. <span>Code checks.</span></h2>
+        <ol class="steps">
+          <li><b>1</b><div><h3 class="heading">You talk</h3><p class="body">Hold one button for up to 30 seconds, or type.</p></div></li>
+          <li><b>2</b><div><h3 class="heading">Whisper writes</h3><p class="body">It turns your speech into text on your computer.</p></div></li>
+          <li><b>3</b><div><h3 class="heading">Gemma 4 sorts</h3><p class="body">Cards appear one by one, each as soon as it’s ready.</p></div></li>
+          <li><b>4</b><div><h3 class="heading">Code checks</h3><p class="body">It works out dates, and measures how loud, high and long you said each word.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="start">
+      <div class="column split">
+      <div>
+        <p class="label">Install</p>
+        <h2 class="title">Get Kinetix.</h2>
+        <p class="body">It’s free and open source. You need a Mac, <a href="https://nodejs.org">Node 22</a>, <a href="https://ollama.com">Ollama</a>, <a href="https://brew.sh">Homebrew</a> and about 8 GB of free memory. It understands English.</p>
+      </div>
+      <div>
+      <div class="pick" role="group" aria-label="Who is installing Kinetix?" hidden>
+        <button type="button" aria-controls="human" aria-pressed="true">For a human</button>
+        <button type="button" aria-controls="ai" aria-pressed="false">For AI</button>
+      </div>
+      <div class="way" id="human">
+        <p class="body">Paste these into Terminal.</p>
+      <pre id="commands" tabindex="0"><code>brew install whisper-cpp ffmpeg
+curl -L --create-dirs -o ~/.whisper/ggml-small.en.bin \
+  https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.en.bin
+ollama pull gemma4:12b
+git clone https://github.com/strixeon/kinetix
+cd kinetix &amp;&amp; npm start</code></pre>
+      <p class="actions"><button class="button primary" type="button" data-copy="commands">Copy commands</button><a class="button glass" href="https://github.com/strixeon/kinetix">View on GitHub</a></p>
+      <p class="small">Then open localhost:3305 and allow the microphone.</p>
+      </div>
+      <div class="way" id="ai">
+        <p class="body">Paste this into Claude Code, Codex (ChatGPT) or Gemini CLI, and it can do the setup for you. In a regular chat, the AI will guide you through it instead.</p>
+      <pre class="prompt" id="prompt" tabindex="0"><code>Install Kinetix on my Mac and start it. It's an open-source voice-to-tasks app that runs locally: https://github.com/strixeon/kinetix
+
+Read the README first and follow its setup steps. If you can't run commands on my computer, give me one step at a time and wait for my reply.
+
+1. Check what I already have: Node 22 or later, Homebrew, Ollama, ffmpeg, whisper-cpp, and about 20 GB of free disk space. Tell me what's missing and ask before installing or downloading anything.
+2. Install only what's missing. Make sure Ollama is running.
+3. Download the Whisper model named in the README to ~/.whisper/ggml-small.en.bin. It should be about 488 MB. If it's only a few hundred KB, the download went wrong.
+4. Pull gemma4:12b with Ollama. It needs about 8 GB of free memory. If my Mac has less, use gemma3:4b and start Kinetix with MODELS=gemma3:4b.
+5. Clone the repo into my home folder and run npm start inside it. There is nothing to npm install.
+6. Check that http://localhost:3305/api/health answers, then open http://localhost:3305 and tell me to allow the microphone.
+7. Tell me how to start Kinetix again later: open Terminal, run cd ~/kinetix &amp;&amp; npm start, and keep that window open. Warn me if closing this session will stop it.
+
+Don't use sudo or change my other settings without asking. If a step fails, show me the error and fix it before moving on.</code></pre>
+      <p class="actions"><button class="button primary" type="button" data-copy="prompt">Copy prompt</button></p>
+      </div>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="column">
+      <a class="logo" href="https://strixeon.com" aria-label="Built by Strixeon"><svg viewBox="-128 -128 256 256" width="22" height="22" aria-hidden="true"><path d="M0-94 70 0 0 94-70 0Z" fill="#fff" stroke="#fff" stroke-width="52" stroke-linejoin="round"/></svg>Strixeon</a>
+      <p class="small">Built by Strixeon.<br>MIT license. <a href="font-licenses.txt">Font licenses</a>.</p>
+    </div>
+  </footer>
+  <script src="page.js" type="module"></script>
+</body>
+</html>

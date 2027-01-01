@@ -1,0 +1,21 @@
+{
+  "day": "2027-01-04",
+  "clips": [
+    {"file":"01-stressed.wav","text":"Book the flight to Berlin and send Marco the slides by Friday.","stressed":["Berlin"],"city":["Berlin"],"date":"2027-01-08"},
+    {"file":"01-flat.wav","text":"Book the flight to Berlin and send Marco the slides by Friday.","stressed":[],"city":["Berlin"],"date":"2027-01-08"},
+    {"file":"02-stressed.wav","text":"Send the investor deck to Priya tomorrow and call the bank about the loan.","stressed":["tomorrow"],"date":"2027-01-05"},
+    {"file":"02-flat.wav","text":"Send the investor deck to Priya tomorrow and call the bank about the loan.","stressed":[],"date":"2027-01-05"},
+    {"file":"03-stressed.wav","text":"I need to renew my passport before the trip to Lisbon on January 20th.","stressed":["passport"],"city":["Lisbon"],"date":"2027-01-20"},
+    {"file":"03-flat.wav","text":"I need to renew my passport before the trip to Lisbon on January 20th.","stressed":[],"city":["Lisbon"],"date":"2027-01-20"},
+    {"file":"04-stressed.wav","text":"Check flights from Lyon to Düsseldorf next Friday.","stressed":["Düsseldorf"],"city":["Lyon","Düsseldorf"],"date":"2027-01-15"},
+    {"file":"04-flat.wav","text":"Check flights from Lyon to Düsseldorf next Friday.","stressed":[],"city":["Lyon","Düsseldorf"],"date":"2027-01-15"},
+    {"file":"05-stressed.wav","text":"Text Anna that the dinner moved to Thursday and buy flowers for the table.","stressed":["Anna"]},
+    {"file":"05-flat.wav","text":"Text Anna that the dinner moved to Thursday and buy flowers for the table.","stressed":[]},
+    {"file":"06-stressed.wav","text":"The physics report is due on Wednesday and I still have to print the photos.","stressed":["physics"],"date":"2027-01-06"},
+    {"file":"06-flat.wav","text":"The physics report is due on Wednesday and I still have to print the photos.","stressed":[],"date":"2027-01-06"},
+    {"file":"07-stressed.wav","text":"Find a hotel in Copenhagen for January 12th and pack the camera.","stressed":["hotel"],"city":["Copenhagen"],"date":"2027-01-12"},
+    {"file":"07-flat.wav","text":"Find a hotel in Copenhagen for January 12th and pack the camera.","stressed":[],"city":["Copenhagen"],"date":"2027-01-12"},
+    {"file":"08-stressed.wav","text":"Pay the rent on Thursday, water the plants, and return the library books.","stressed":["rent"],"date":"2027-01-07"},
+    {"file":"08-flat.wav","text":"Pay the rent on Thursday, water the plants, and return the library books.","stressed":[],"date":"2027-01-07"}
+  ]
+}
