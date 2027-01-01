@@ -298,7 +298,7 @@ To use your own recordings, put `.wav` files in a folder with a `manifest.json` 
 
 [MIT](LICENSE) © 2026 Strixeon. The Inter, Manrope, Geist and Geist Mono typefaces are included under the [SIL Open Font License](public/font-licenses.txt).
 
-Kinetix was started on December 29, 2026. The Git history was reset on January 1, 2027.
+Kinetix was started on January 1, 2027.
 
 ---
 
